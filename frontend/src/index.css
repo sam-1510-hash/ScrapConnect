@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #0f6e4a;
+  --primary-dark: #0b5438;
+  --primary-deeper: #0b2b1f;
+  --primary-light: #e7f6ef;
+  --primary-lighter: #f3fcf8;
+  --accent: #8fd6b9;
+  --text-primary: #1a2e2a;
+  --text-secondary: #2a4b3f;
+  --text-muted: #3c5e51;
+  --border-light: #d7ebe1;
+  --bg-main: #f6fbf9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+/* ========== GOOGLE TRANSLATE — LOWER RIGHT ========== */
+
+/* Hide Google's ugly top banner */
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+  display: none !important;
+}
+body {
+  top: 0 !important;
+}
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+.goog-text-highlight {
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* ========== Floating pill — LOWER RIGHT ========== */
+#google_translate_element {
+  position: fixed !important;
+  bottom: 24px;
+  right: 24px;
+  top: auto;
+  z-index: 99999;
+  background: #ffffff;
+  border-radius: 50px;
+  padding: 8px 16px;
+  box-shadow: 0 8px 25px rgba(15, 110, 74, 0.25);
+  border: 1px solid #e2f0e8;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+}
+
+#google_translate_element:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(15, 110, 74, 0.35);
+}
+
+#google_translate_element::before {
+  content: '🌐';
+  margin-right: 8px;
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+#google_translate_element .goog-te-combo {
+  border: none !important;
+  background: transparent !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  color: #0f6e4a !important;
+  padding: 4px 8px !important;
+  cursor: pointer;
+  outline: none;
+  vertical-align: middle;
+}
+
+#google_translate_element .goog-te-gadget {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.85rem !important;
+  color: #0f6e4a !important;
+  vertical-align: middle;
+}
+
+/* Hide "Powered by Google" text */
+.goog-logo-link {
+  display: none !important;
+}
+.goog-te-gadget > span:not(.goog-te-combo) {
+  display: none !important;
+}
+.goog-te-gadget {
+  color: transparent !important;
+}
+.goog-te-gadget .goog-te-combo {
+  color: #0f6e4a !important;
+}
